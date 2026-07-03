@@ -1,7 +1,7 @@
 function ComponentsD(){
     return(
         <div  className="component">
-            <h1>Component D</h1>
+            <h1>ComponentD</h1>
         </div>
     )
 }
